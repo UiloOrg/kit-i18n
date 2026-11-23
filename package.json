@@ -32,7 +32,9 @@
     "test:rules": "uilo-rules check"
   },
   "dependencies": {
-    "@uilo/i18n": "^0.1.2"
+    "@uilo/i18n": "^0.1.2",
+    "@uilo/kit-tokens": "^0.1.1",
+    "@uilo/kit-style": "^0.1.0"
   },
   "peerDependencies": {
     "vue": "^3.5.0"
@@ -66,5 +68,11 @@
   "publishConfig": {
     "registry": "http://localhost:4873",
     "access": "restricted"
+  },
+  "uilo": {
+    "titles": {
+      "zh-CN": "国际化",
+      "en-US": "i18n"
+    }
   }
 }

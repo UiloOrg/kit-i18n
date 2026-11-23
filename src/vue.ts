@@ -1,7 +1,6 @@
 import { formatTemplate, getByPath, hasIcuParams } from '@uilo/i18n';
 import { computed, reactive, ref } from 'vue';
 
-
 import type { I18nOptions, MessageParams, MessageTree } from '@uilo/i18n';
 
 const createProxy = (
