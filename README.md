@@ -1,5 +1,7 @@
 # @uilo/kit-i18n
 
+简体中文 | [English](https://github.com/UiloOrg/kit-i18n/blob/main/README.en.md)
+
 前端运行时多语言：对象访问、ICU 格式化与 Vue 集成。服务端语言包与生成 CLI 在 `@uilo/i18n`。
 
 ## 安装
