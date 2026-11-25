@@ -1,16 +1,16 @@
 # @uilo/kit-i18n
 
-简体中文 | [English](https://github.com/UiloOrg/kit-i18n/blob/main/README.en.md)
+English | [简体中文](https://github.com/UiloOrg/kit-i18n/blob/main/README.zh-CN.md)
 
-前端运行时多语言：对象访问、ICU 格式化与 Vue 集成。服务端语言包与生成 CLI 在 `@uilo/i18n`。
+Frontend runtime i18n: object access, ICU formatting and Vue integration. Server message packs and the generation CLI live in `@uilo/i18n`.
 
-## 安装
+## Install
 
 ```bash
 pnpm add @uilo/kit-i18n
 ```
 
-## 应用使用
+## Usage
 
 ```ts
 import { createVueI18n } from '@uilo/kit-i18n/vue';
@@ -30,6 +30,6 @@ export const { i18n, locale, setLocale } = createVueI18n<Messages>({
 <p>{{ i18n.launcher.market.installed({ version: app.version }) }}</p>
 ```
 
-- 对象访问，不提供 `t('key')`；带 ICU 参数的叶子是函数。
-- 只做运行时；语言包生成与校验见 `@uilo/i18n` 的 `uilo-i18n` 命令。
-- 缺语言或 key 时回退 `fallbackLocale`。
+- Object access only; no `t('key')`; ICU leaves are functions.
+- Runtime only; message generation and checks live in the `@uilo/i18n` CLI.
+- Missing locale or key falls back to `fallbackLocale`.
