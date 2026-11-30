@@ -1,6 +1,6 @@
 {
   "name": "@uilo/kit-i18n",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Uilo 前端运行时多语言：对象访问、ICU 格式化与 Vue 集成",
   "type": "module",
   "main": "./dist/index.js",
@@ -16,7 +16,8 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "bin"
   ],
   "scripts": {
     "build": "tsup src/index.ts src/vue.ts --format esm --dts --clean",
@@ -73,5 +74,8 @@
       "zh-CN": "国际化",
       "en-US": "i18n"
     }
+  },
+  "bin": {
+    "uilo-i18n": "./bin/uilo-i18n.mjs"
   }
 }
