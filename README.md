@@ -1,10 +1,15 @@
-# @uilo/kit-i18n
+# i18n @uilo/kit-i18n
 
 English | [简体中文](https://github.com/UiloOrg/kit-i18n/blob/main/README.zh-CN.md)
 
+> Auto-generated. Edit `content/zh-CN.md` in this package, then run `pnpm docs:gen`.
+
 Frontend runtime i18n: object access, ICU formatting and Vue integration. Server message packs and the generation CLI live in `@uilo/i18n`.
 
-- Documentation: [uilo.dev/components/kit-i18n](https://uilo.dev/components/kit-i18n)
+- Category：Functions
+- Since：0.1.2
+- Repository：[UiloOrg/kit-i18n](https://github.com/UiloOrg/kit-i18n)
+- Documentation：[uilo.dev/components/kit-i18n](https://uilo.dev/components/kit-i18n)
 
 ## Install
 
@@ -35,3 +40,19 @@ export const { i18n, locale, setLocale } = createVueI18n<Messages>({
 - Object access only; no `t('key')`; ICU leaves are functions.
 - Runtime only; message generation and checks live in the `@uilo/i18n` CLI.
 - Missing locale or key falls back to `fallbackLocale`.
+
+## API
+
+### Functions
+
+#### `createVueI18n`
+
+```ts
+createVueI18n<M extends object = Record<string, unknown>>(options: I18nOptions<M>)
+```
+
+| Parameter | Type             | Default | Description |
+| --------- | ---------------- | ------- | ----------- |
+| `options` | `I18nOptions<M>` | —       | —           |
+
+**Returns**：`void`
