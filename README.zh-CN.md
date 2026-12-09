@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # 国际化 @uilo/kit-i18n
 
 [English](https://github.com/UiloOrg/kit-i18n/blob/main/README.md) | 简体中文
