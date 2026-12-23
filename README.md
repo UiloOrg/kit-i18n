@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-i18n/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit `content/zh-CN.md` in this package, then run `pnpm docs:gen`.
-
 Frontend runtime i18n: object access, ICU formatting and Vue integration. Server message packs and the generation CLI live in `@uilo/i18n`.
 
 - Category: Functions
