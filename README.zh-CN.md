@@ -12,7 +12,6 @@
 前端运行时多语言：对象访问、ICU 格式化与 Vue 集成。服务端语言包与生成 CLI 在 `@uilo/i18n`。
 
 - 分类：函数
-- 起始版本：0.1.4
 - 仓库：[UiloOrg/kit-i18n](https://github.com/UiloOrg/kit-i18n)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/kit-i18n](https://uiloorg.github.io/kit/zh-CN/components/kit-i18n)
 
