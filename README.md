@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
-    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://uiloorg.github.io/kit/brand/uilo-kit-lockup-dark.svg" />
+    <img src="https://uiloorg.github.io/kit/brand/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
   </picture>
 </p>
 
@@ -59,4 +59,4 @@ createVueI18n<M extends object = Record<string, unknown>>(options: I18nOptions<M
 | --------- | ---------------- | ------- | ----------- |
 | `options` | `I18nOptions<M>` | —       | —           |
 
-**Returns**：`void`
+**Returns**: `void`

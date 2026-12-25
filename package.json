@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-i18n",
   "version": "1.0.0",
-  "description": "Uilo 前端运行时多语言：对象访问、ICU 格式化与 Vue 集成",
+  "description": "Uilo frontend runtime i18n: object access, ICU formatting and Vue integration",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
