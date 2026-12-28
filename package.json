@@ -1,6 +1,6 @@
 {
   "name": "@uilo/kit-i18n",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Uilo frontend runtime i18n: object access, ICU formatting and Vue integration",
   "type": "module",
   "main": "./dist/index.js",
